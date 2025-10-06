@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player</title>
+    <link rel="stylesheet" href="Player.css">
+</head>
+
+<body>
+
+    <div class="form-container2">
+        <h2>Player Registration</h2>
+        <form>
+            <label for="ID">ID</label>
+            <input type="text" placeholder="Enter the character ID">
+
+            <label for="gameTime">Game of time</label>
+            <input type="date" required>
+
+            <label for="clasification">Select an option</label>
+            <select required>
+                <option value="">None</option>
+                <option value="A">clasification A</option>
+                <option value="B">clasification B</option>
+                <option value="C">clasification C</option>
+            </select>
+
+            <label for="descripcion">Character description</label>
+            <textarea id="descripcion" name="descripcion" rows="5" cols="40"
+                placeholder="Describe the character here..." required></textarea>
+
+            <label for="Photo">Profile Photo</label>
+            <input type="file" name="Photo" accept="image/*" required>
+
+             <button type="submit">submit</button>
+            <button type="reset">reset</button>
+        </form>
+    </div>
+
+</body>
+
+</html>
